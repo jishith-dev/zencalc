@@ -1,0 +1,8 @@
+{
+  "name": "zencalc",
+  "version": "1.0.0",
+  "author": "Jishith-dev",
+  "repo": "https://github.com/Jishith-dev/zencalc",
+  "description": "mini runnable project",
+  "main": "main.zen"
+}
